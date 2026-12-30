@@ -2,7 +2,7 @@
 
 A WhatsApp bot and stats dashboard for a group chat that is counting its way to one million beers.
 Members post a photo of each beer with a running number ("#885"); the bot reads the group, logs every
-beer into SQLite and publishes a leaderboard, per-person pages, a head-to-head comparison and a live
+beer into SQLite and publishes a leaderboard, per-person pages and a live
 "who's drinking right now" board to Netlify after every new beer.
 
 **This repository is a showcase.** The source is private because the database, the member list and the
@@ -81,7 +81,6 @@ re-importing an export over a database that already holds the same messages.
 |---|---|
 | Home | Leaderboard, milestone progress, trends, records, rivalries, monthly champions, heatmap, weekly recap |
 | Person | One member's log, streaks, achievements, personal charts |
-| Head-to-head | Cumulative race between any two members (client-side) |
 | Live | Big-screen board of the current session, with a sound on each new beer |
 | Review | Admin queue for posts without a readable number (password-protected, never published) |
 
